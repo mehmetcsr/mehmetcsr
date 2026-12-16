@@ -10,12 +10,18 @@ Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. csrq
 |---|---|---|
 | MüşteriRadar | Bitirme projesi: işletmelerin bölgesindeki potansiyel müşterileri bulup takip etmesi, kendi ML modelleri | JavaScript, Cloudflare Workers, D1 |
 | [UniCep](https://github.com/mehmetcsr/unicep) | Üniversite öğrencileri için Android uygulaması | JavaScript, Android |
-| Sahadayız | Halı saha rezervasyon uygulaması | Web / mobil |
+| [Sahadayız](https://github.com/mehmetcsr/sahadayiz) | Halı saha rezervasyon ve işletme yönetimi uygulaması | Web / mobil |
 | [csrqrmenu.com](https://github.com/mehmetcsr/csrqrmenu-site) | Markamın tanıtım sitesi; işletmeler için QR menü ve yönetim paneli | HTML, CSS, JavaScript, Cloudflare |
 | [Leon Fitness](https://github.com/mehmetcsr/leon-fitness-otomasyonu) | Spor salonu üye ve ödeme takibi masaüstü uygulaması | C#, Windows Forms |
 | [Kalori tahmini](https://github.com/mehmetcsr/fitness-kalori-tahmini) | Fitness verisiyle model eğitimi | Python |
 | [Güvenlik Otomasyonu](https://github.com/mehmetcsr/guvenlik-otomasyonu) | Güvenlik taşeron firması için görev ve kazanç takibi | Electron, JavaScript |
 | [Data-Structures-Assignments](https://github.com/mehmetcsr/Data-Structures-Assignments) | Veri yapıları ödevleri | C |
+
+## QR menü müşteri projeleri
+
+[Sağlam Et Döner](https://github.com/mehmetcsr/saglam-et-doner-qr-menu), [Twins Cafe](https://github.com/mehmetcsr/twins-cafe-qr-menu), [Bear Lounge](https://github.com/mehmetcsr/bear-lounge-qr-menu), [Çix Makarna](https://github.com/mehmetcsr/cix-makarna-qr-menu), [Terra Cafe](https://github.com/mehmetcsr/terra-cafe-qr-menu)
+
+Kurumsal müşteri projeleri (site, bayi portalı, e-ticaret) gizli depoda tutulur.
 
 ## Deneyim
 
