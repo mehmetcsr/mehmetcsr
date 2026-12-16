@@ -1,4 +1,4 @@
-﻿# Mehmet Ömer Coşar
+# Mehmet Ömer Coşar
 
 Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. csrqrmenu adıyla restoran, kafe ve dükkânlara QR menü ve yönetim paneli kurup satıyorum. Siber güvenliğe, özellikle savunma tarafına (SOC, log analizi) yöneliyorum; bu alanda başlangıç seviyesindeyim.
 
@@ -11,9 +11,10 @@ Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. csrq
 | MüşteriRadar | Bitirme projesi: işletmelerin bölgesindeki potansiyel müşterileri bulup takip etmesi, kendi ML modelleri | JavaScript, Cloudflare Workers, D1 |
 | UniCep | Üniversite öğrencileri için Android uygulaması | JavaScript, Android |
 | Sahadayız | Halı saha rezervasyon uygulaması | Web / mobil |
-| csrqrmenu | İşletmeler için QR menü ve yönetim paneli | HTML, CSS, JavaScript, Cloudflare |
-| Leon Fitness | Spor salonu üye ve ödeme takibi masaüstü uygulaması | C#, Windows Forms |
-| ML ders projesi | Fitness verisiyle model eğitimi | Python |
+| [csrqrmenu.com](https://github.com/mehmetcsr/csrqrmenu-site) | Markamın tanıtım sitesi; işletmeler için QR menü ve yönetim paneli | HTML, CSS, JavaScript, Cloudflare |
+| [Leon Fitness](https://github.com/mehmetcsr/leon-fitness-otomasyonu) | Spor salonu üye ve ödeme takibi masaüstü uygulaması | C#, Windows Forms |
+| [Kalori tahmini](https://github.com/mehmetcsr/fitness-kalori-tahmini) | Fitness verisiyle model eğitimi | Python |
+| [Güvenlik Otomasyonu](https://github.com/mehmetcsr/guvenlik-otomasyonu) | Güvenlik taşeron firması için görev ve kazanç takibi | Electron, JavaScript |
 | [Data-Structures-Assignments](https://github.com/mehmetcsr/Data-Structures-Assignments) | Veri yapıları ödevleri | C |
 
 ## Deneyim
