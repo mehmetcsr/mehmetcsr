@@ -9,7 +9,7 @@ Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. csrq
 | Proje | Ne yapıyor | Teknoloji |
 |---|---|---|
 | MüşteriRadar | Bitirme projesi: işletmelerin bölgesindeki potansiyel müşterileri bulup takip etmesi, kendi ML modelleri | JavaScript, Cloudflare Workers, D1 |
-| UniCep | Üniversite öğrencileri için Android uygulaması | JavaScript, Android |
+| [UniCep](https://github.com/mehmetcsr/unicep) | Üniversite öğrencileri için Android uygulaması | JavaScript, Android |
 | Sahadayız | Halı saha rezervasyon uygulaması | Web / mobil |
 | [csrqrmenu.com](https://github.com/mehmetcsr/csrqrmenu-site) | Markamın tanıtım sitesi; işletmeler için QR menü ve yönetim paneli | HTML, CSS, JavaScript, Cloudflare |
 | [Leon Fitness](https://github.com/mehmetcsr/leon-fitness-otomasyonu) | Spor salonu üye ve ödeme takibi masaüstü uygulaması | C#, Windows Forms |
