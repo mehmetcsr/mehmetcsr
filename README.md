@@ -23,8 +23,8 @@ Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. CSR 
 |---|---|
 | LAST GUARD PPF: kurumsal site, bayi portalı | [lastguardppf.com](https://lastguardppf.com) |
 | Soylu Kimya: e-ticaret | [soylukimya.com](https://www.soylukimya.com) |
-| Matoğlu Dekorasyon: tanıtım sitesi (demo) | [matogluinsaat.csrqrmenu.com](https://matogluinsaat.csrqrmenu.com) |
-| MüşteriRadar (bitirme projesi) | [radar.csrqrmenu.com](https://radar.csrqrmenu.com) |
+| Matoğlu Dekorasyon: tanıtım sitesi | [matogludekorasyon.com](https://matogluinsaat.csrqrmenu.com) |
+| MüşteriRadar (bitirme projesi) | [musteriradar.com](https://radar.csrqrmenu.com) |
 | Sağlam Et Döner: QR menü | [canlı](https://saglametdoner.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/saglam-et-doner-qr-menu) |
 | Twins Cafe: QR menü | [canlı](https://twinscafe.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/twins-cafe-qr-menu) |
 | Bear Lounge: QR menü | [canlı](https://bearlounge.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/bear-lounge-qr-menu) |
