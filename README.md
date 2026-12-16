@@ -19,7 +19,7 @@ Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. csrq
 
 ## QR menü müşteri projeleri
 
-[Sağlam Et Döner](https://github.com/mehmetcsr/saglam-et-doner-qr-menu), [Twins Cafe](https://github.com/mehmetcsr/twins-cafe-qr-menu), [Bear Lounge](https://github.com/mehmetcsr/bear-lounge-qr-menu), [Çix Makarna](https://github.com/mehmetcsr/cix-makarna-qr-menu), [Terra Cafe](https://github.com/mehmetcsr/terra-cafe-qr-menu)
+[Sağlam Et Döner](https://github.com/mehmetcsr/saglam-et-doner-qr-menu), [Twins Cafe](https://github.com/mehmetcsr/twins-cafe-qr-menu), [Bear Lounge](https://github.com/mehmetcsr/bear-lounge-qr-menu), [Çix Makarna](https://github.com/mehmetcsr/cix-makarna-qr-menu)
 
 Kurumsal müşteri projeleri (site, bayi portalı, e-ticaret) gizli depoda tutulur.
 
