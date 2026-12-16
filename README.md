@@ -1,6 +1,17 @@
 # Mehmet Ömer Coşar
 
-Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. CSR Tech girişimimiz ve csrqrmenu markamız ile işletmelere QR menü, web sitesi, mobil uygulama ve otomasyon geliştiriyoruz. SİSTAŞ stajlarımda telekomünikasyon (çağrı merkezi) yazılımlarıyla çalıştım. Siber güvenliğe giriş düzeyinde bilgim var; savunma tarafında (SOC, log analizi) ilerliyorum.
+Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. CSR Tech girişimimiz ve [csrqrmenu](https://csrqrmenu.com) markamız ile restoran, kafe, spor salonu, güvenlik, otomotiv, kimya ve dekorasyon sektörlerindeki işletmelere web sitesi, QR menü, e-ticaret, mobil uygulama ve otomasyon geliştiriyoruz.
+
+SİSTAŞ stajlarımda telekomünikasyon (çağrı merkezi) yazılımlarıyla çalıştım. Siber güvenliğe giriş düzeyinde bilgim var; savunma tarafında (SOC, log analizi) ilerliyorum.
+
+## Yapay zekâ ile geliştirme
+
+Yapay zekâyı günlük geliştirme sürecimde aktif kullanıyorum:
+
+- İhtiyaç analizi ve çözüm tasarımı
+- Kod geliştirme, hata ayıklama ve test
+- Dokümantasyon ve yayın öncesi kontroller
+- Ürünlere yapay zekâ ve makine öğrenmesi ekleme (MüşteriRadar: kendi modellerimiz çalışıyor, yapay zekâ entegrasyonu geliştiriliyor)
 
 2027 bahar döneminde tam zamanlı uzun dönem staj / işyeri eğitimi arıyorum.
 
@@ -15,7 +26,9 @@ Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. CSR 
 | [Leon Fitness](https://github.com/mehmetcsr/leon-fitness-otomasyonu) | Spor salonu üye ve ödeme takibi masaüstü uygulaması | C#, Windows Forms |
 | [Kalori tahmini](https://github.com/mehmetcsr/fitness-kalori-tahmini) | Fitness verisiyle model eğitimi | Python |
 | [Güvenlik Otomasyonu](https://github.com/mehmetcsr/guvenlik-otomasyonu) | Güvenlik taşeron firması için görev ve kazanç takibi | Electron, JavaScript |
-| [Data-Structures-Assignments](https://github.com/mehmetcsr/Data-Structures-Assignments) | Veri yapıları ödevleri | C |
+| [Data-Structures-Assignments](https://github.com/mehmetcsr/Data-Structures-Assignments) | Veri yapıları ödev ve alıştırmaları | C |
+| [ml-lab-notebooks](https://github.com/mehmetcsr/ml-lab-notebooks) | Makine öğrenmesi ders çalışmaları | Python |
+| [csharp-windows-forms-lab](https://github.com/mehmetcsr/csharp-windows-forms-lab) | Görsel programlama ders uygulamaları | C#, SQLite |
 
 ## Canlı işler
 
@@ -41,4 +54,4 @@ JavaScript, HTML, CSS, PHP, C#, C++, Python, SQL Server, Cloudflare Workers, Lin
 
 ## İletişim
 
-[LinkedIn](https://www.linkedin.com/in/mehmet-%C3%B6mer-co%C5%9Far-401210315/)
+[LinkedIn](https://www.linkedin.com/in/mehmet-%C3%B6mer-co%C5%9Far-401210315/) | [csrqrmenu.com](https://csrqrmenu.com)
