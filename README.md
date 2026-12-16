@@ -1,6 +1,6 @@
 # Mehmet Ömer Coşar
 
-Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. csrqrmenu adıyla restoran, kafe ve dükkânlara QR menü ve yönetim paneli kurup satıyorum. Siber güvenliğe, özellikle savunma tarafına (SOC, log analizi) yöneliyorum; bu alanda başlangıç seviyesindeyim.
+Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. CSR Tech girişimimiz ve csrqrmenu markamız ile işletmelere QR menü, web sitesi, mobil uygulama ve otomasyon geliştiriyoruz. SİSTAŞ stajlarımda telekomünikasyon (çağrı merkezi) yazılımlarıyla çalıştım. Siber güvenliğe giriş düzeyinde bilgim var; savunma tarafında (SOC, log analizi) ilerliyorum.
 
 2027 bahar döneminde tam zamanlı uzun dönem staj / işyeri eğitimi arıyorum.
 
@@ -17,11 +17,18 @@ Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. csrq
 | [Güvenlik Otomasyonu](https://github.com/mehmetcsr/guvenlik-otomasyonu) | Güvenlik taşeron firması için görev ve kazanç takibi | Electron, JavaScript |
 | [Data-Structures-Assignments](https://github.com/mehmetcsr/Data-Structures-Assignments) | Veri yapıları ödevleri | C |
 
-## QR menü müşteri projeleri
+## Canlı işler
 
-[Sağlam Et Döner](https://github.com/mehmetcsr/saglam-et-doner-qr-menu), [Twins Cafe](https://github.com/mehmetcsr/twins-cafe-qr-menu), [Bear Lounge](https://github.com/mehmetcsr/bear-lounge-qr-menu), [Çix Makarna](https://github.com/mehmetcsr/cix-makarna-qr-menu)
-
-Kurumsal müşteri projeleri (site, bayi portalı, e-ticaret) gizli depoda tutulur.
+| İş | Adres |
+|---|---|
+| LAST GUARD PPF: kurumsal site, bayi portalı | [lastguardppf.com](https://lastguardppf.com) |
+| Soylu Kimya: e-ticaret | [soylukimya.com](https://www.soylukimya.com) |
+| Matoğlu Dekorasyon: tanıtım sitesi (demo) | [matogluinsaat.csrqrmenu.com](https://matogluinsaat.csrqrmenu.com) |
+| MüşteriRadar (bitirme projesi) | [radar.csrqrmenu.com](https://radar.csrqrmenu.com) |
+| Sağlam Et Döner: QR menü | [canlı](https://saglametdoner.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/saglam-et-doner-qr-menu) |
+| Twins Cafe: QR menü | [canlı](https://twinscafe.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/twins-cafe-qr-menu) |
+| Bear Lounge: QR menü | [canlı](https://bearlounge.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/bear-lounge-qr-menu) |
+| Çix Makarna: QR menü | [canlı](https://cixmakarna.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/cix-makarna-qr-menu) |
 
 ## Deneyim
 
