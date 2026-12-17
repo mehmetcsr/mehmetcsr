@@ -1,6 +1,6 @@
 # Mehmet Ömer Coşar
 
-Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. CSR Tech girişimimizin markası [csrqrmenu](https://csrqrmenu.com) ile restoran, kafe, spor salonu, güvenlik, otomotiv, kimya ve dekorasyon sektörlerindeki işletmelere web sitesi, QR menü, e-ticaret, mobil uygulama, otomasyon ve NFC'li yeni nesil ürünler geliştiriyor, başlangıç düzeyinde siber güvenlik hizmeti veriyoruz.
+Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. CSR Tech girişimimiz (markamız [csrqrmenu](https://csrqrmenu.com)) olarak 10'dan fazla işletmeye hizmet verdik. Restoran, kafe, spor salonu, güvenlik, otomotiv, kimya ve dekorasyon sektörlerindeki işletmelere web sitesi, QR menü, e-ticaret, mobil uygulama, otomasyon ve NFC'li yeni nesil ürünler geliştiriyor, başlangıç düzeyinde siber güvenlik hizmeti veriyoruz.
 
 SİSTAŞ stajlarımda telekomünikasyon (çağrı merkezi) yazılımlarıyla çalıştım. Siber güvenliğe giriş düzeyinde bilgim var; savunma tarafında (SOC, log analizi) ilerliyorum.
 
@@ -38,7 +38,7 @@ Yapay zekâyı günlük geliştirme sürecimde aktif kullanıyorum:
 | LAST GUARD PPF: kurumsal site, bayi portalı | [lastguardppf.com](https://lastguardppf.com) |
 | Soylu Kimya: e-ticaret | [soylukimya.com](https://www.soylukimya.com) |
 | Matoğlu Dekorasyon: tanıtım sitesi | [matogludekorasyon.com](https://matogludekorasyon.com) |
-| MüşteriRadar (bitirme projesi) | [musteriradar.com](https://radar.csrqrmenu.com) |
+| MüşteriRadar (bitirme projesi) | [radar.csrqrmenu.com](https://radar.csrqrmenu.com) |
 | Sağlam Et Döner: QR menü | [canlı](https://saglametdoner.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/saglam-et-doner-qr-menu) |
 | Twins Cafe: QR menü | [canlı](https://twinscafe.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/twins-cafe-qr-menu) |
 | Bear Lounge: QR menü | [canlı](https://bearlounge.csrqrmenu.com) - [kod](https://github.com/mehmetcsr/bear-lounge-qr-menu) |
