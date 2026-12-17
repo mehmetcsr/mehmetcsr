@@ -23,6 +23,7 @@ Yapay zekâyı günlük geliştirme sürecimde aktif kullanıyorum:
 | [UniCep](https://github.com/mehmetcsr/unicep) | Üniversite öğrencileri için Android uygulaması | JavaScript, Android |
 | [Sahadayız](https://github.com/mehmetcsr/sahadayiz) | Halı saha rezervasyon ve işletme yönetimi uygulaması | Web / mobil |
 | [csrqrmenu.com](https://github.com/mehmetcsr/csrqrmenu-site) | Markamın tanıtım sitesi; işletmeler için QR menü ve yönetim paneli | HTML, CSS, JavaScript, Cloudflare |
+| [Puanla](https://github.com/mehmetcsr/puanla) | NFC kart ve QR ile açılan puanlama ve yönlendirme sayfaları; ayarlanabilir NFC kart çözümlerimizin temeli | HTML, CSS, JavaScript, Supabase |
 | [Leon Fitness](https://github.com/mehmetcsr/leon-fitness-otomasyonu) | Spor salonu üye ve ödeme takibi masaüstü uygulaması | C#, Windows Forms |
 | [Kalori tahmini](https://github.com/mehmetcsr/fitness-kalori-tahmini) | Fitness verisiyle model eğitimi | Python |
 | [Güvenlik Otomasyonu](https://github.com/mehmetcsr/guvenlik-otomasyonu) | Güvenlik taşeron firması için görev ve kazanç takibi | Electron, JavaScript |
