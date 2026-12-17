@@ -1,6 +1,6 @@
 # Mehmet Ömer Coşar
 
-Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. CSR Tech girişimimiz ve [csrqrmenu](https://csrqrmenu.com) markamız ile restoran, kafe, spor salonu, güvenlik, otomotiv, kimya ve dekorasyon sektörlerindeki işletmelere web sitesi, QR menü, e-ticaret, mobil uygulama ve otomasyon geliştiriyoruz.
+Karabük Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. CSR Tech girişimimizin markası [csrqrmenu](https://csrqrmenu.com) ile restoran, kafe, spor salonu, güvenlik, otomotiv, kimya ve dekorasyon sektörlerindeki işletmelere web sitesi, QR menü, e-ticaret, mobil uygulama, otomasyon ve NFC'li yeni nesil ürünler geliştiriyor, başlangıç düzeyinde siber güvenlik hizmeti veriyoruz.
 
 SİSTAŞ stajlarımda telekomünikasyon (çağrı merkezi) yazılımlarıyla çalıştım. Siber güvenliğe giriş düzeyinde bilgim var; savunma tarafında (SOC, log analizi) ilerliyorum.
 
@@ -50,7 +50,7 @@ Yapay zekâyı günlük geliştirme sürecimde aktif kullanıyorum:
 
 ## Teknolojiler
 
-JavaScript, HTML, CSS, PHP, C#, C++, Python, SQL Server, Cloudflare Workers, Linux (temel)
+C (en hakim olduğum dil), C++, C#, JavaScript, HTML, CSS, PHP, Python, SQL Server, Cloudflare Workers, Linux (temel)
 
 ## İletişim
 
